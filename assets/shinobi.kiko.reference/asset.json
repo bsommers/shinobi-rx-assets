@@ -5,7 +5,7 @@
   "name": "Kiko — Botany Shinobi",
   "description": "Herbologist bomber: long brown hair, indigo/forest apothecary shinobi gear, bamboo specimen basket, kama and powder bombs.",
   "version": "1.0.0",
-  "license": "LicenseRef-Owner-Private",
+  "license": "Apache-2.0",
   "author": "Non",
   "tags": [
     "character:kiko",
@@ -31,9 +31,20 @@
     "note": "Plate image-2.png"
   },
   "licenseInfo": {
-    "status": "needs-review",
-    "redistribute": false,
-    "commercialUse": false
+    "spdx": "Apache-2.0",
+    "status": "self-owned",
+    "redistribute": true,
+    "commercialUse": true,
+    "attribution": {
+      "required": true,
+      "text": "Copyright Non. Licensed under the Apache License, Version 2.0.",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "evidence": [
+      "Owner declared Apache-2.0 for development release 2026-12-14"
+    ],
+    "verifiedBy": "Non",
+    "verifiedAt": "2026-12-15"
   },
   "files": [
     {

@@ -8,8 +8,8 @@
       "format": "png",
       "hash": "e8527b517bead8ead1be3cb5e883b74e889682323f01512a501d90e11baa0f0e",
       "id": "look.inked-feudal-character-art",
-      "license": "LicenseRef-Owner-Private",
-      "licenseStatus": "needs-review",
+      "license": "Apache-2.0",
+      "licenseStatus": "self-owned",
       "name": "Inked Feudal Character Art",
       "palette": [
         "#2B282C",
@@ -34,8 +34,8 @@
       "format": "png",
       "hash": "b955b5eaf7afef1293ecd4daa9f1ad73d1f902228ca9caebc89f2da907eff42f",
       "id": "look.mams-club-cyber-shinobi-uniform",
-      "license": "LicenseRef-Owner-Private",
-      "licenseStatus": "needs-review",
+      "license": "Apache-2.0",
+      "licenseStatus": "self-owned",
       "name": "Mam's Club Cyber-Shinobi Uniform",
       "palette": [
         "#1E4D8C",
@@ -61,8 +61,8 @@
       "format": "png",
       "hash": "107f6ee43b93586345394f8094d078c39c9e1da4b41cfa2f846b570e6031e826",
       "id": "look.shogun-samurai-armor",
-      "license": "LicenseRef-Owner-Private",
-      "licenseStatus": "needs-review",
+      "license": "Apache-2.0",
+      "licenseStatus": "self-owned",
       "name": "Shogun Samurai Armor",
       "palette": [
         "#262428",
@@ -88,8 +88,8 @@
       "format": "png",
       "hash": "d41620ceab6ecfe71a19f12d70d042ddbb60dd3f8ad9e56c2102bb3b24f517a9",
       "id": "shinobi.benkai.reference",
-      "license": "LicenseRef-Owner-Private",
-      "licenseStatus": "needs-review",
+      "license": "Apache-2.0",
+      "licenseStatus": "self-owned",
       "name": "Benkai — Heavy Courier / Vanguard",
       "palette": [
         "#1E4D8C",
@@ -117,8 +117,8 @@
       "format": "png",
       "hash": "27187ad8995129bfe7094f10cc1cea361a0b537a4389e897a4916dcc6fb314fd",
       "id": "shinobi.kiko.reference",
-      "license": "LicenseRef-Owner-Private",
-      "licenseStatus": "needs-review",
+      "license": "Apache-2.0",
+      "licenseStatus": "self-owned",
       "name": "Kiko — Botany Shinobi",
       "palette": [
         "#1E4D8C",
@@ -147,8 +147,8 @@
       "format": "png",
       "hash": "b77373741a79b86a7ac48eb085b57a56393b050806ac6053763fbb94e115afe0",
       "id": "shinobi.ned.reference",
-      "license": "LicenseRef-Owner-Private",
-      "licenseStatus": "needs-review",
+      "license": "Apache-2.0",
+      "licenseStatus": "self-owned",
       "name": "Ned — Master Shinobi / Ninja Leader",
       "palette": [
         "#1E4D8C",
@@ -176,8 +176,8 @@
       "format": "png",
       "hash": "3f948f25cd345114eb2649cb2d82c4dabaf7cac74b39cbb7128a496a689c6158",
       "id": "shinobi.neo.reference",
-      "license": "LicenseRef-Owner-Private",
-      "licenseStatus": "needs-review",
+      "license": "Apache-2.0",
+      "licenseStatus": "self-owned",
       "name": "Neo — Pharmacy Shinobi",
       "palette": [
         "#1E4D8C",
@@ -206,8 +206,8 @@
       "format": "png",
       "hash": "c15e97f4c55097f80f9ecb4cadda6106f7aaa38904ce42ce2096352231e93a58",
       "id": "shinobi.orochi.reference",
-      "license": "LicenseRef-Owner-Private",
-      "licenseStatus": "needs-review",
+      "license": "Apache-2.0",
+      "licenseStatus": "self-owned",
       "name": "Shogun Orochi",
       "palette": [
         "#262428",
@@ -238,8 +238,8 @@
   "formatVersion": 1,
   "library": {
     "description": "Shared characters, reference plates, and reusable look assets (art styles, armor, clothing) for Mam's Club: Shinobi Rx and Pallet Runner.",
-    "hash": "a9f164ef5eedea79b5f460ca6e051d4c127764112bf5d399c7ae71ea238d6301",
-    "license": "LicenseRef-Owner-Private",
+    "hash": "31436ade4b83cf0d641f3f4e033341d3f5586d3731f15f96a06bbd3faab5b325",
+    "license": "Apache-2.0",
     "name": "shinobi-rx-assets",
     "tags": [
       "game:pallet-runner",

@@ -4,7 +4,7 @@ Shared asset library for **Mam's Club: Shinobi Rx** and **Mam's Club: Pallet Run
 
 Reusable game assets in the [game-factory](https://github.com/bsommers/game-factory) asset-library format. Browse [INDEX.md](INDEX.md) or [INDEX.json](INDEX.json).
 
-License metadata is currently `LicenseRef-Owner-Private` / `needs-review` (see each `asset.json`). Repo is public for development sharing; do not redistribute commercially until license status is cleared.
+License: [Apache-2.0](LICENSE). Library and asset descriptors use SPDX `Apache-2.0` with `licenseInfo.status: self-owned`.
 
 ## Layout
 
