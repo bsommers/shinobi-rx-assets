@@ -1,0 +1,25 @@
+{
+  "$schema": "tools/library/schemas/library.schema.json",
+  "formatVersion": 2,
+  "name": "shinobi-rx-assets",
+  "version": "0.1.0",
+  "license": "LicenseRef-Owner-Private",
+  "description": "Shared characters, reference plates, and reusable look assets (art styles, armor, clothing) for Mam's Club: Shinobi Rx and Pallet Runner.",
+  "tags": [
+    "universe:mams-club",
+    "game:shinobi-rx",
+    "game:pallet-runner"
+  ],
+  "assetTypes": [
+    "character",
+    "look",
+    "doc"
+  ],
+  "authors": [
+    "Non"
+  ],
+  "limits": {
+    "fileBytes": 16777216,
+    "libraryBytes": 134217728
+  }
+}

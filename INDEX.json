@@ -1,0 +1,251 @@
+{
+  "assets": [
+    {
+      "author": "Non",
+      "bytes": 475592,
+      "description": "Detailed dark-inked stylized character illustration: crisp black linework, subtle cross-hatching, rich painterly shading.",
+      "descriptor": "assets/look.inked-feudal-character-art/asset.json",
+      "format": "png",
+      "hash": "e8527b517bead8ead1be3cb5e883b74e889682323f01512a501d90e11baa0f0e",
+      "id": "look.inked-feudal-character-art",
+      "license": "LicenseRef-Owner-Private",
+      "licenseStatus": "needs-review",
+      "name": "Inked Feudal Character Art",
+      "palette": [
+        "#2B282C",
+        "#9E2A2B",
+        "#4A3566",
+        "#D4A84F"
+      ],
+      "preview": "assets/look.inked-feudal-character-art/preview.png",
+      "tags": [
+        "look:art-style",
+        "style:inked-feudal",
+        "universe:mams-club"
+      ],
+      "type": "look",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Non",
+      "bytes": 259781,
+      "description": "Royal blue Mam's Club pharmacy vest + badge over navy shinobi gi, carbon tactical plating, cyber arm, serum belt, tabi; includes master cape variant notes.",
+      "descriptor": "assets/look.mams-club-cyber-shinobi-uniform/asset.json",
+      "format": "png",
+      "hash": "b955b5eaf7afef1293ecd4daa9f1ad73d1f902228ca9caebc89f2da907eff42f",
+      "id": "look.mams-club-cyber-shinobi-uniform",
+      "license": "LicenseRef-Owner-Private",
+      "licenseStatus": "needs-review",
+      "name": "Mam's Club Cyber-Shinobi Uniform",
+      "palette": [
+        "#1E4D8C",
+        "#1A2230",
+        "#2C2F36",
+        "#D4AF37"
+      ],
+      "preview": "assets/look.mams-club-cyber-shinobi-uniform/preview.png",
+      "tags": [
+        "clan:mams-club",
+        "look:clothing",
+        "look:uniform",
+        "universe:mams-club"
+      ],
+      "type": "look",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Non",
+      "bytes": 475600,
+      "description": "Layered black/crimson lacquered ō-yoroi, horned kabuto, gold trim, purple-gold jinbaori — outfit only, no character identity.",
+      "descriptor": "assets/look.shogun-samurai-armor/asset.json",
+      "format": "png",
+      "hash": "107f6ee43b93586345394f8094d078c39c9e1da4b41cfa2f846b570e6031e826",
+      "id": "look.shogun-samurai-armor",
+      "license": "LicenseRef-Owner-Private",
+      "licenseStatus": "needs-review",
+      "name": "Shogun Samurai Armor",
+      "palette": [
+        "#262428",
+        "#9E2A2B",
+        "#4B3468",
+        "#D5A951"
+      ],
+      "preview": "assets/look.shogun-samurai-armor/preview.png",
+      "tags": [
+        "look:armor",
+        "look:shogun",
+        "period:feudal-japan",
+        "universe:mams-club"
+      ],
+      "type": "look",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Non",
+      "bytes": 806697,
+      "description": "Vanguard courier: massive lacquered blue armor, modular cargo pack, giant kanabō pestle-club.",
+      "descriptor": "assets/shinobi.benkai.reference/asset.json",
+      "format": "png",
+      "hash": "d41620ceab6ecfe71a19f12d70d042ddbb60dd3f8ad9e56c2102bb3b24f517a9",
+      "id": "shinobi.benkai.reference",
+      "license": "LicenseRef-Owner-Private",
+      "licenseStatus": "needs-review",
+      "name": "Benkai — Heavy Courier / Vanguard",
+      "palette": [
+        "#1E4D8C",
+        "#262428",
+        "#D4AF37",
+        "#2C2F36"
+      ],
+      "preview": "assets/shinobi.benkai.reference/preview.png",
+      "tags": [
+        "character:benkai",
+        "clan:mams-club",
+        "game:pallet-runner",
+        "game:shinobi-rx",
+        "look:heavy-courier",
+        "role:hero"
+      ],
+      "type": "character",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Non",
+      "bytes": 558487,
+      "description": "Herbologist bomber: long brown hair, indigo/forest apothecary shinobi gear, bamboo specimen basket, kama and powder bombs.",
+      "descriptor": "assets/shinobi.kiko.reference/asset.json",
+      "format": "png",
+      "hash": "27187ad8995129bfe7094f10cc1cea361a0b537a4389e897a4916dcc6fb314fd",
+      "id": "shinobi.kiko.reference",
+      "license": "LicenseRef-Owner-Private",
+      "licenseStatus": "needs-review",
+      "name": "Kiko — Botany Shinobi",
+      "palette": [
+        "#1E4D8C",
+        "#1B4D3E",
+        "#2C2F36",
+        "#D4AF37",
+        "#5A3B25"
+      ],
+      "preview": "assets/shinobi.kiko.reference/preview.png",
+      "tags": [
+        "character:kiko",
+        "clan:mams-club",
+        "game:pallet-runner",
+        "game:shinobi-rx",
+        "look:herbologist",
+        "role:hero"
+      ],
+      "type": "character",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Non",
+      "bytes": 630826,
+      "description": "Grandmaster of the clan: navy master robes, cybernetic left arm with gold accents, long flowing cape, master ninjatō.",
+      "descriptor": "assets/shinobi.ned.reference/asset.json",
+      "format": "png",
+      "hash": "b77373741a79b86a7ac48eb085b57a56393b050806ac6053763fbb94e115afe0",
+      "id": "shinobi.ned.reference",
+      "license": "LicenseRef-Owner-Private",
+      "licenseStatus": "needs-review",
+      "name": "Ned — Master Shinobi / Ninja Leader",
+      "palette": [
+        "#1E4D8C",
+        "#1A2230",
+        "#D4AF37",
+        "#2C2F36"
+      ],
+      "preview": "assets/shinobi.ned.reference/preview.png",
+      "tags": [
+        "character:ned",
+        "clan:mams-club",
+        "game:pallet-runner",
+        "game:shinobi-rx",
+        "look:cyber-shinobi",
+        "role:hero"
+      ],
+      "type": "character",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Non",
+      "bytes": 518976,
+      "description": "Stealth extraction specialist: blue Mam's Club cyber-ninja with minimal weapons, beanie + ocular scanner, single cyber-ninjatō.",
+      "descriptor": "assets/shinobi.neo.reference/asset.json",
+      "format": "png",
+      "hash": "3f948f25cd345114eb2649cb2d82c4dabaf7cac74b39cbb7128a496a689c6158",
+      "id": "shinobi.neo.reference",
+      "license": "LicenseRef-Owner-Private",
+      "licenseStatus": "needs-review",
+      "name": "Neo — Pharmacy Shinobi",
+      "palette": [
+        "#1E4D8C",
+        "#1A2230",
+        "#2C2F36",
+        "#D4AF37",
+        "#8A5A36"
+      ],
+      "preview": "assets/shinobi.neo.reference/preview.png",
+      "tags": [
+        "character:neo",
+        "clan:mams-club",
+        "game:pallet-runner",
+        "game:shinobi-rx",
+        "look:cyber-shinobi",
+        "role:hero"
+      ],
+      "type": "character",
+      "version": "1.0.0"
+    },
+    {
+      "author": "Non",
+      "bytes": 950698,
+      "description": "Antagonist: anthropomorphic orange tabby cat in ornate ō-yoroi shogun armor, horned kabuto, purple jinbaori, daisho.",
+      "descriptor": "assets/shinobi.orochi.reference/asset.json",
+      "format": "png",
+      "hash": "c15e97f4c55097f80f9ecb4cadda6106f7aaa38904ce42ce2096352231e93a58",
+      "id": "shinobi.orochi.reference",
+      "license": "LicenseRef-Owner-Private",
+      "licenseStatus": "needs-review",
+      "name": "Shogun Orochi",
+      "palette": [
+        "#262428",
+        "#9E2A2B",
+        "#4B3468",
+        "#D5A951",
+        "#D49A4F"
+      ],
+      "preview": "assets/shinobi.orochi.reference/preview.png",
+      "tags": [
+        "character:orochi",
+        "game:shinobi-rx",
+        "look:shogun-armor",
+        "role:antagonist",
+        "species:cat"
+      ],
+      "type": "character",
+      "version": "1.0.0"
+    }
+  ],
+  "counts": {
+    "byType": {
+      "character": 5,
+      "look": 3
+    },
+    "total": 8
+  },
+  "formatVersion": 1,
+  "library": {
+    "description": "Shared characters, reference plates, and reusable look assets (art styles, armor, clothing) for Mam's Club: Shinobi Rx and Pallet Runner.",
+    "hash": "a9f164ef5eedea79b5f460ca6e051d4c127764112bf5d399c7ae71ea238d6301",
+    "license": "LicenseRef-Owner-Private",
+    "name": "shinobi-rx-assets",
+    "tags": [
+      "game:pallet-runner",
+      "game:shinobi-rx",
+      "universe:mams-club"
+    ],
+    "version": "0.1.0"
+  }
+}
