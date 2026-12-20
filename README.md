@@ -1,5 +1,7 @@
 # shinobi-rx-assets
 
+> **Part of the Game Factory ecosystem** — see the [Game Factory Handbook](https://github.com/bsommers/game-factory-handbook) ([this repo's page](https://github.com/bsommers/game-factory-handbook/blob/HEAD/handbook/02-repos/shinobi-rx-assets.md)) for how this repo fits with the others.
+
 Shared asset library for **Mam's Club: Shinobi Rx** and **Mam's Club: Pallet Runner**.
 
 Reusable game assets in the [game-factory](https://github.com/bsommers/game-factory) asset-library format. Browse [INDEX.md](INDEX.md) or [INDEX.json](INDEX.json).
