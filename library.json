@@ -4,7 +4,7 @@
   "name": "shinobi-rx-assets",
   "version": "0.1.0",
   "license": "Apache-2.0",
-  "description": "Shared characters, reference plates, and reusable look assets (art styles, armor, clothing) for Mam's Club: Shinobi Rx and Pallet Runner.",
+  "description": "Shared characters, reference plates, reusable look assets (art styles, armor, clothing) and Meshy 3D models (rigged characters, props) for Mam's Club: Shinobi Rx and Pallet Runner.",
   "tags": [
     "universe:mams-club",
     "game:shinobi-rx",
@@ -13,7 +13,8 @@
   "assetTypes": [
     "character",
     "look",
-    "doc"
+    "doc",
+    "model"
   ],
   "authors": [
     "Non"
